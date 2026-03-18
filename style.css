@@ -48,12 +48,17 @@ p {
 
 
 .photo-section {
+    margin: 10px;
+    border-top: 1px solid #ddd;
     display: grid;
     display: flex;
     grid-template-rows: 0.1fr;
     grid-template-columns: repeat(3, 1fr);
-    justify-content: center;
-    align-items: end;
+}
+
+.lol {
+    margin: 10px;
+    background-color: whitesmoke;
 }
 
 .photo-section h2 {
@@ -64,18 +69,27 @@ p {
 
 .photo-section img {
     display: flex;
+    justify-self: center;
     width: 100%;
-    max-width: 390px;
+    max-width: 453px;
 }
 
-.forimg1,
-.forimg2,
-.forimg3 {
+.forimg {
+
     text-align: center;
 }
 
+
+
+.last {
+    border-top: 1px solid #ddd;
+    border-left: 6px solid #0073e6;
+    background-color: whitesmoke;
+    margin: 10px
+}
+
 .foot {
+    border-top: 1px solid #ddd;
     display: flex;
-    justify-content: center;
     align-content: flex-end;
 }
